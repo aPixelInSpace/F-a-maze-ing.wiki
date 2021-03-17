@@ -2,9 +2,8 @@
 
 - [Usage](#usage)
   - [Command Line Interface](#command-line-interface)
-    - [Canvas](#canvas)
-    - [Grid](#Grid)
-      - [g-ortho](#g-ortho)
+    - [[Canvas|Canvas]]
+    - [[Grid|Grid]]
   - [Website](#website)
 
 # Usage
@@ -59,16 +58,6 @@ The result might look like this :
 There are a number of actions available for each step. Note that *not* every combination will yield a valid maze.
 
 It is possible to get every option for a given action by using ``--help`` so for example ``s-rectangle --help``
-
-### Grid
-
-#### g-ortho
-
-Classic grid where every cell has four neighbors (except on the edge)
-
-```
-  -e, --empty    (Default: false) If true, the grid will have no internal connections
-```
 
 ## Website
 
