@@ -42,7 +42,7 @@ Octagonal and square grid where every cell has eight or four neighbors (except o
 
 ## g-pentac
 
-Pentagone 'Cairo' grid where every cell has five neighbors (except on the edge)
+Pentagon 'Cairo' grid where every cell has five neighbors (except on the edge)
 
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
