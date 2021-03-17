@@ -3,13 +3,8 @@
 - [Usage](#usage)
   - [Command Line Interface](#command-line-interface)
     - [Canvas](#canvas)
-      - [s-rectangle](#s-rectangle)
-      - [s-triangle](#s-triangle)
-      - [s-ellipse](#s-ellipse)
-      - [s-hexagon](#s-hexagon)
-      - [s-pentagon](#s-pentagon)
-      - [s-pentagonStar](#s-pentagonstar)
-      - [s-image](#s-image)
+    - [Grid](#Grid)
+      - [g-ortho](#g-ortho)
   - [Website](#website)
 
 # Usage
@@ -65,95 +60,14 @@ There are a number of actions available for each step. Note that *not* every com
 
 It is possible to get every option for a given action by using ``--help`` so for example ``s-rectangle --help``
 
-### Canvas
+### Grid
 
-There are two types of canvas : Array2d and ArrayOfA.
+#### g-ortho
 
-Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can be used for a polar maze.
-
-#### s-rectangle
-
-- Array2d type
+Classic grid where every cell has four neighbors (except on the edge)
 
 ```
-  -r, --rows       Required. The number of rows.
-
-  -c, --columns    Required. The number of columns.
-```
-
-#### s-triangle
-
-- Array2d type
-
-```
-  -b, --base           Required. The length of the base.
-
-  --baseat             (Default: 0) The position of the base Bottom, Top, Left or Right.
-
-  --basedecrement      (Default: 1) The decrement value for the base.
-
-  --heightincrement    (Default: 1) The increment value for the height.
-```
-
-#### s-ellipse
-
-- Array2d type
-
-```
-  -r, --rowRadiusLength        Required. The length for the horizontal radius.
-
-  -c, --columnRadiusLength     Required. The length for the vertical radius.
-
-  --rowenlargingfactor         (Default: 0) Zoom factor on the horizontal axis.
-
-  --columnenlargingfactor      (Default: 0) Zoom factor on the vertical axis.
-
-  --rowtranslationfactor       (Default: 0) Translation factor on the horizontal axis.
-
-  --columntranslationfactor    (Default: 0) Translation factor on the vertical axis.
-
-  --ellipsefactor              (Default: 0) Inside ellipse factor.
-
-  --side                       (Default: 0) Indicate whether the ellipse is Inside or Outside.
-```
-
-#### s-hexagon
-
-- Array2d type
-
-```
-  -s, --edgeSize    Required. The length of one side of the hexagon.
-```
-
-#### s-pentagon
-
-- Array2d type
-
-```
-  -s, --edgeSize    Required. The length of one side of the pentagon.
-```
-
-#### s-pentagonStar
-
-- Array2d type
-
-```
-  -g, --greatEdgeSize    Required. The length of the great side of the pentagon star.
-
-  -s, --smallEdgeSize    Required. The length of the small side of the pentagon star.
-```
-
-#### s-image
-
-- Array2d type
-
-Get a canvas/shape from an image. It works on the levels of black (with a parametrable tolerance) on each pixel.
-
-
-```
-  -p, --path         Required. The full path of the image file
-
-  -t, --tolerance    (Default: 0) The tolerance on the pixel color.
+  -e, --empty    (Default: false) If true, the grid will have no internal connections
 ```
 
 ## Website
