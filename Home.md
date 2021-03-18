@@ -4,6 +4,7 @@
   - [Command Line Interface](#command-line-interface)
     - [[Canvas|Canvas]]
     - [[Grid|Grid]]
+    - [[Maze Algorithm|Maze-Algorithm]]
   - [Website](#website)
 
 # Usage
