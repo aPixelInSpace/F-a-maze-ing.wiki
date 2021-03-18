@@ -5,6 +5,7 @@
     - [[Canvas|Canvas]]
     - [[Grid|Grid]]
     - [[Maze Algorithm|Maze-Algorithm]]
+    - [[Render|Render]]
   - [Website](#website)
 
 # Usage
