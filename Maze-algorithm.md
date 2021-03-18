@@ -1,6 +1,6 @@
 A maze algorithm will operate on a grid to open or close connections between cells.
 
-Some algorithm works by choosing a 'direction' instead of choosing a neighbor. These 'direction' algorithms might not give a valid maze where every cell is reachable.
+Some algorithm works by choosing a 'direction' instead of choosing a neighbor. These 'direction' algorithms might not give a valid maze (on some grid configuration) where every cell is reachable.
 
   - [Binary Tree](#Binary-Tree)
   - [Sidewinder](#Sidewinder)
