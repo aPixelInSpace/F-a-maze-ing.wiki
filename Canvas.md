@@ -2,18 +2,18 @@ There are two types of canvas : Array2d and ArrayOfA.
 
 Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can be used for a polar maze.
 
-  - [s-rectangle](#s-rectangle)
-  - [s-triangle](#s-triangle)
-  - [s-ellipse](#s-ellipse)
-  - [s-hexagon](#s-hexagon)
-  - [s-pentagon](#s-pentagon)
-  - [s-pentagonStar](#s-pentagonstar)
-  - [s-image](#s-image)
-  - [s-disk](#s-disk)
+  - [Rectangle](#Rectangle)
+  - [Triangle](#Triangle)
+  - [Ellipse](#Ellipse)
+  - [Hexagon](#Hexagon)
+  - [Pentagon](#Pentagon)
+  - [Pentagon Star](#Pentagon-Star)
+  - [Image](#Image)
+  - [Disk](#Disk)
 
-## s-rectangle
+## Rectangle
 
-- Array2d type
+s-rectangle
 
 ```
   -r, --rows       Required. The number of rows.
@@ -21,9 +21,11 @@ Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can b
   -c, --columns    Required. The number of columns.
 ```
 
-## s-triangle
+(Array2d type)
 
-- Array2d type
+## Triangle
+
+s-triangle
 
 ```
   -b, --base           Required. The length of the base.
@@ -35,9 +37,11 @@ Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can b
   --heightincrement    (Default: 1) The increment value for the height.
 ```
 
-## s-ellipse
+(Array2d type)
 
-- Array2d type
+## Ellipse
+
+s-ellipse
 
 ```
   -r, --rowRadiusLength        Required. The length for the horizontal radius.
@@ -57,25 +61,31 @@ Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can b
   --side                       (Default: 0) Indicate whether the ellipse is Inside or Outside.
 ```
 
-## s-hexagon
+(Array2d type)
 
-- Array2d type
+## Hexagon
+
+s-hexagon
 
 ```
   -s, --edgeSize    Required. The length of one side of the hexagon.
 ```
 
-## s-pentagon
+(Array2d type)
 
-- Array2d type
+## Pentagon
+
+s-pentagon
 
 ```
   -s, --edgeSize    Required. The length of one side of the pentagon.
 ```
 
-## s-pentagonStar
+(Array2d type)
 
-- Array2d type
+## Pentagon Star
+
+s-pentagonStar
 
 ```
   -g, --greatEdgeSize    Required. The length of the great side of the pentagon star.
@@ -83,9 +93,11 @@ Array2d canvas can be used on all but the polar maze, only ArrayOfA canvas can b
   -s, --smallEdgeSize    Required. The length of the small side of the pentagon star.
 ```
 
-## s-image
+(Array2d type)
 
-- Array2d type
+## Image
+
+s-image
 
 Get a canvas/shape from an image. It works on the levels of black (with a parametrable tolerance) on each pixel.
 
@@ -96,9 +108,11 @@ Get a canvas/shape from an image. It works on the levels of black (with a parame
   -t, --tolerance    (Default: 0) The tolerance on the pixel color.
 ```
 
-## s-disk
+(Array2d type)
 
-- ArrayOfA type
+## Disk
+
+s-disk
 
 ```
   -r, --rings     Required. The number of rings.
@@ -107,3 +121,5 @@ Get a canvas/shape from an image. It works on the levels of black (with a parame
 
   -c, --center    (Default: 3) Number of cells for the central ring.
 ```
+
+(ArrayOfA type)
