@@ -13,7 +13,7 @@
 
 ## Command Line Interface
 
-To use the CLI you first need to download [the app](https://github.com/aPixelInSpace/F-a-maze-ing) and to have on your computer the [.Net Core 5 runtime](https://dotnet.microsoft.com/download).
+To use the CLI you first need to download [the latest release](https://github.com/aPixelInSpace/F-a-maze-ing/releases/tag/v1.0) and to have on your computer the [.Net Core 5 runtime](https://dotnet.microsoft.com/download).
 
 The CLI is designed to be composable with a maximum of options on each step to create unique and beautiful mazes.
 
