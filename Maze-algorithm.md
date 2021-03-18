@@ -19,7 +19,7 @@ Some algorithm works by choosing a 'direction' instead of choosing a neighbor. T
   - [Growing Tree mix oldest and last](#Growing-Tree-Mix-Oldest-And-Last)
   - [Growing Tree direction](#Growing-Tree-Direction)
   - [Growing Tree spiral](#Growing-Tree-Spiral)
-  - [No maze](#NoMaze)
+  - [No maze](#No-Maze)
 
 ## Binary Tree
 
