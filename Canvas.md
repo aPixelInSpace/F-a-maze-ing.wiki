@@ -103,7 +103,7 @@ Get a canvas/shape from an image. It works on the levels of black (with a parame
 ```
   -r, --rings     Required. The number of rings.
 
-  -w, --ratio     Required. Width/height ratio.
+  -w, --ratio     (Default: 1) Width/height ratio.
 
-  -c, --center    Required. Number of cells for the central ring.
+  -c, --center    (Default: 3) Number of cells for the central ring.
 ```
