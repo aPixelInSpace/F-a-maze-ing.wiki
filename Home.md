@@ -6,6 +6,7 @@
     - [[Grid|Grid]]
     - [[Maze Algorithm|Maze-Algorithm]]
     - [[Render|Render]]
+    - [[Output|Output]]
   - [Website](#website)
 
 # Usage
