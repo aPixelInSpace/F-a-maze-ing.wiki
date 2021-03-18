@@ -1,17 +1,19 @@
 A grid holds the connections between the cells and their configuration.
 
-- [g-ortho](#g-ortho)
-- [g-hex](#g-hex)
-- [g-tri](#g-tri)
-- [g-octas](#g-octas)
-- [g-pentac](#g-pentac)
-- [g-brick](#g-brick)
-- [g-polar](#g-polar)
+- [Orthogonal](#Orthogonal)
+- [Hexagonal](#Hexagonal)
+- [Triangular](#Triangular)
+- [Octagonal and Square](#Octagonal-and-Square)
+- [Pentagonal Cairo](#Pentagonal-Cairo)
+- [Brick](#Brick)
+- [Polar](#Polar)
 
-## g-ortho
+## Orthogonal
 
 Classic grid where every cell has four neighbors (except on the edge)
 
+g-ortho
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -20,10 +22,12 @@ Classic grid where every cell has four neighbors (except on the edge)
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-hex
+## Hexagonal
 
 Hexagonal grid where every cell has six neighbors (except on the edge)
 
+g-hex
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -32,10 +36,12 @@ Hexagonal grid where every cell has six neighbors (except on the edge)
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-tri
+## Triangular
 
 Triangular grid where every cell has three neighbors (except on the edge)
 
+g-tri
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -44,10 +50,12 @@ Triangular grid where every cell has three neighbors (except on the edge)
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-octas
+## Octagonal and Square
 
 Octagonal and square grid where every cell has eight or four neighbors (except on the edge)
 
+g-octas
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -56,10 +64,12 @@ Octagonal and square grid where every cell has eight or four neighbors (except o
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-pentac
+## Pentagonal Cairo
 
 Pentagon 'Cairo' grid where every cell has five neighbors (except on the edge)
 
+g-pentac
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -68,10 +78,12 @@ Pentagon 'Cairo' grid where every cell has five neighbors (except on the edge)
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-brick
+## Brick
 
 Brick grid where every cell has six neighbors (except on the edge). Same as the hexagonal grid but the connections between the cells is different.
 
+g-brick
+
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
 
@@ -80,9 +92,11 @@ Brick grid where every cell has six neighbors (except on the edge). Same as the 
   -w, --weave    (Default: 0) Value between 0.0 and 1.0 to generate 'bridges' / weave the maze
 ```
 
-## g-polar
+## Polar
 
 Polar grid where every cell has a number of neighbors that expand toward the edge.
+
+g-polar
 
 ```
   -e, --empty    (Default: false) If true, the grid will have no internal connections
