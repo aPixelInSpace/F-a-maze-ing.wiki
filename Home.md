@@ -28,7 +28,7 @@ The actions are :
 For example, the following line will generate a text maze in a file :
 
 ```
-.\Mazes.exe s-rectangle -r 6 -c 10 : g-ortho : a-hk -s 1 : rt-ortho : o-file -p "./test.txt"
+.\Mazes.exe s-rectangle -r 6 -c 10 : g-ortho : a-hk -s 1 : rt-ortho -e : o-file -p "./test.txt"
 ```
 
 Each part is separated by a '**:**' wich is used as the pipe symbol.
@@ -41,7 +41,7 @@ Let's break it down :
 | s-rectangle -r 6 -c 10      | a rectangle shape with 6 rows and 10 columns
 | g-ortho                     | an orthogonal grid type
 | a-hk -s 1                   | use the "Hunt and Kill" algorithm with a random seed of 1 to generare the maze
-| rt-ortho                    | the text unicode render
+| rt-ortho -e                 | the text unicode render with an entrace and an exit
 | o-file -p "./test.txt"      | save on the disk into the specified file
 
 The result might look like this :
