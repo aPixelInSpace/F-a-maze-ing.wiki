@@ -21,11 +21,11 @@ The basic idea is to *pipe* different actions to generate and visualize, in the 
 
 The actions are :
 
-1. Choosing a canvas
-2. Choosing a type of grid
-3. Choosing a maze generator algorithm
-4. Choosing a render
-5. Choosing an output
+1. [[Choosing a canvas|Canvas]]
+2. [[Choosing a type of grid|Grid]]
+3. [[Choosing a maze generator algorithm|Maze-Algorithm]]
+4. [[Choosing a render|Render]]
+5. [[Choosing an output|Output]]
 
 For example, the following line will generate a text maze in a file :
 
