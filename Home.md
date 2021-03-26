@@ -8,6 +8,7 @@
     - [[Render|Render]]
     - [[Output|Output]]
   - [Website](#website)
+- [Build](#build)
 
 # Usage
 
@@ -65,3 +66,9 @@ It is possible to get every option for a given action by using ``--help`` so for
 ## Website
 
 A website in preview version is available [here](http://mazes.apixelinspace.com/) where you can generate random mazes.
+
+# Build
+
+To build the project from the code source, you'll need the last dotnet SDK available here https://dotnet.microsoft.com/download/dotnet/5.0
+
+After you've cloned the project from Github, just navigate to the root folder (where the f-a-maze-ing.sln file is) and run the command "dotnet build". It should restore all dependencies and compile everything.
